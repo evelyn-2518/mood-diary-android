@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <EditText
+        android:id="@+id/editTextMood"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="輸入心情文字" />
+
+    <TextView
+        android:id="@+id/textViewPreview"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="預覽文字"
+        android:textSize="18sp"
+        android:paddingTop="8dp"
+        android:textColor="#000000" />
+
+    <ImageView
+        android:id="@+id/imageViewMood"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/happy" />
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:orientation="horizontal"
+        android:gravity="center">
+
+        <ImageButton
+            android:id="@+id/btnHappy"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:src="@drawable/happy"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="快樂" />
+
+        <ImageButton
+            android:id="@+id/btnSad"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:src="@drawable/sad"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="難過" />
+
+        <ImageButton
+            android:id="@+id/btnAngry"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:src="@drawable/angry"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="生氣" />
+
+        <ImageButton
+            android:id="@+id/btnLove"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:src="@drawable/love"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="愛心" />
+
+        <ImageButton
+            android:id="@+id/btnSleepy"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:src="@drawable/sleepy"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="想睡" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:orientation="horizontal"
+        android:gravity="center">
+
+        <Button
+            android:id="@+id/colorPickerButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="選擇顏色" />
+
+    </LinearLayout>
+
+</LinearLayout>
