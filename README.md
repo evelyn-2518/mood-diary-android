@@ -1,4 +1,4 @@
-# 心情日記 Mood Diary（Android）
+# 心情日記（Android App）
 
 大二下「行動應用程式」期末專題，用 Java 開發的 Android 心情日記。
 
